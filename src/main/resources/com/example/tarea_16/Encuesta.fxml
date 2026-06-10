@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="622.0" prefWidth="597.0" spacing="10.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tarea_16.EncuestaController">
+   <children>
+      <Label text="PREGUNTAS Y RESPUESTAS ENCUESTA">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Separator prefWidth="200.0" />
+      <Label text="1. Que lenguaje usa la JVM?" />
+      <RadioButton fx:id="p1a" mnemonicParsing="false" text="Java" />
+      <RadioButton fx:id="p1b" layoutX="288.0" layoutY="228.0" mnemonicParsing="false" text="Python" />
+      <RadioButton fx:id="p1c" layoutX="288.0" layoutY="236.0" mnemonicParsing="false" text="PHP" />
+      <Separator layoutX="10.0" layoutY="226.0" prefWidth="200.0" />
+      <Label layoutX="236.0" layoutY="194.0" text="2. Que significa POO?" />
+      <RadioButton fx:id="p2a" layoutX="288.0" layoutY="211.0" mnemonicParsing="false" text="Programación Orientada a Objetos" />
+      <RadioButton fx:id="p2b" layoutX="281.0" layoutY="228.0" mnemonicParsing="false" text="Programación Operativa Online" />
+      <RadioButton fx:id="p2c" layoutX="289.0" layoutY="245.0" mnemonicParsing="false" text="Piolin Ordena Oraciones" />
+      <Separator layoutX="10.0" layoutY="296.0" prefWidth="200.0" />
+      <Label layoutX="236.0" layoutY="228.0" text="3. Cual no permite duplicados?" />
+      <RadioButton fx:id="p3a" layoutX="288.0" layoutY="245.0" mnemonicParsing="false" text="HashSet" />
+      <RadioButton fx:id="p3b" layoutX="281.0" layoutY="262.0" mnemonicParsing="false" text="ArrayList" />
+      <RadioButton fx:id="p3c" layoutX="289.0" layoutY="279.0" mnemonicParsing="false" text="LinkedList" />
+      <Separator layoutX="10.0" layoutY="90.0" prefWidth="200.0" />
+      <Label layoutX="236.0" layoutY="262.0" text="4. Que método compara objetos?" />
+      <RadioButton fx:id="p4a" layoutX="288.0" layoutY="279.0" mnemonicParsing="false" text="equals()" />
+      <RadioButton fx:id="p4b" layoutX="281.0" layoutY="296.0" mnemonicParsing="false" text="compare()" />
+      <RadioButton fx:id="p4c" layoutX="289.0" layoutY="313.0" mnemonicParsing="false" text="object()" />
+      <Separator layoutX="30.0" layoutY="470.0" prefWidth="200.0" />
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="20.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#calcular" text="Finalizar Encuesta" />
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </HBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>
